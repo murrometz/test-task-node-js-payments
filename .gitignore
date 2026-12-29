@@ -5,3 +5,4 @@
 .env
 /generated
 .DS_STORE
+/.idea/
