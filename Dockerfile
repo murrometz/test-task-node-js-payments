@@ -4,6 +4,7 @@ WORKDIR /app
 COPY package*.json prisma.config.ts ./
 COPY prisma/schema.prisma ./prisma/
 RUN npm ci --no-audit --no-fund
+RUN npx prisma generate
 
 COPY tsconfig*.json nest-cli.json ./
 COPY prisma/migrations ./prisma/migrations
